@@ -1,8 +1,4 @@
 package com.example.angatkinmirea
-import com.example.angatkinmirea.domain.model.TodoItem
-import com.example.angatkinmirea.domain.repository.TodoRepository
-import com.example.angatkinmirea.domain.usecase.GetTodosUseCase
-import com.example.angatkinmirea.domain.usecase.ToggleTodoUseCase
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.*
 import org.junit.Test

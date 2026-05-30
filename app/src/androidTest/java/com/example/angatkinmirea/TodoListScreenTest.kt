@@ -3,13 +3,8 @@ import androidx.compose.ui.test.*
 import androidx.compose.ui.test.junit4.createComposeRule
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.rememberNavController
-import com.example.angatkinmirea.domain.model.TodoItem
-import com.example.angatkinmirea.domain.repository.TodoRepository
-import com.example.angatkinmirea.domain.usecase.GetTodosUseCase
-import com.example.angatkinmirea.domain.usecase.ToggleTodoUseCase
 import com.example.angatkinmirea.navigation.NavGraph
 import com.example.angatkinmirea.presentation.ui.screen.TodoListScreen
-import com.example.angatkinmirea.presentation.viewmodel.TodoViewModel
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.activity.ComponentActivity
 import org.junit.Rule
